@@ -19,7 +19,7 @@ export default function AmbientMusic({ playSignal }: Props) {
     if (!playSignal) return;
 
     let disposed = false;
-    const audio = new Audio('/music/ambience.mp3');
+    const audio = new Audio('music/ambience.mp3');
     audio.loop = true;
     audio.volume = 0;
     audio.preload = 'auto';
