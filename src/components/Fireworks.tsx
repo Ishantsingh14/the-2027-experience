@@ -37,7 +37,7 @@ export default function Fireworks({ duration = 3000 }: Props) {
 
     // Play the supplied fireworks sound when the fireworks scene begins.
     // Playback is initiated after the visitor has pressed Continue / Skip.
-    const fireworksAudio = new Audio('/sounds/fireworks.mp3');
+    const fireworksAudio = new Audio('sounds/fireworks.mp3');
     fireworksAudio.volume = 0.65;
     fireworksAudio.play().catch(() => {
       // Keep the visual fireworks working if the browser blocks audio.
